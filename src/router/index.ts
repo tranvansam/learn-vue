@@ -89,6 +89,11 @@ const router = createRouter({
       component: () => import('../views/ProvideInjectView.vue'),
     },
     {
+      path: '/project-requirements',
+      name: 'project-requirements',
+      component: () => import('../views/ProjectRequirementsView.vue'),
+    },
+    {
       path: '/router-demo',
       component: () => import('../views/RouterView.vue'),
       children: [

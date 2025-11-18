@@ -28,6 +28,7 @@ import HelloWorld from './components/HelloWorld.vue'
         <RouterLink to="/component-structure">Cấu trúc Component</RouterLink>
         <RouterLink to="/composables">Composables</RouterLink>
         <RouterLink to="/provide-inject">Provide/Inject</RouterLink>
+        <RouterLink to="/project-requirements">Yêu Cầu Dự Án</RouterLink>
       </nav>
     </div>
   </header>
