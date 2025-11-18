@@ -91,7 +91,7 @@
         <div class="code-comparison">
           <div class="code-block">
             <h4>📝 Template Vue (Input)</h4>
-            <pre><code>&lt;template&gt;
+            <pre v-pre><code>&lt;template&gt;
   &lt;div class="container"&gt;
     &lt;h1&gt;{{ title }}&lt;/h1&gt;
     &lt;button @click="increment"&gt;
@@ -266,7 +266,7 @@ npm install
 npm run dev</code></pre>
         
         <h3>2. Hoặc sử dụng CDN</h3>
-        <pre><code>&lt;script src="https://unpkg.com/vue@3/dist/vue.global.js"&gt;&lt;/script&gt;
+        <pre v-pre><code>&lt;script src="https://unpkg.com/vue@3/dist/vue.global.js"&gt;&lt;/script&gt;
 &lt;div id="app"&gt;
   {{ message }}
 &lt;/div&gt;

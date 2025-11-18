@@ -332,7 +332,7 @@ export function useFetch&lt;T&gt;(url: string, options?: RequestInit) {
                 <p>Đang tải dữ liệu...</p>
               </div>
               <div v-if="fetchUser.error" class="error-state">
-                <p><strong>Lỗi:</strong> {{ fetchUser.error.message }}</p>
+                <p><strong>Lỗi:</strong> {{ errorMessage }}</p>
               </div>
               <div v-if="fetchUser.data" class="success-state">
                 <p><strong>Data:</strong></p>
@@ -645,6 +645,7 @@ const handleSave = () => {
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue'
 import { useCounter } from '@/composables/useCounter'
 import { useLocalStorage } from '@/composables/useLocalStorage'
 import { useFetch } from '@/composables/useFetch'
@@ -661,6 +662,7 @@ const storedName = useLocalStorage<string>('demo-name', '')
 // Demo 3: useFetch
 const fetchUser = useFetch<any>('https://jsonplaceholder.typicode.com/users/1')
 // Không tự động fetch, cần gọi refetch()
+const errorMessage = computed(() => fetchUser.error.value?.message ?? 'Unknown error')
 
 // Demo 4: useToggle
 const toggleDemo = useToggle(false)

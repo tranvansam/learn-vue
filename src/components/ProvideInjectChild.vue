@@ -2,9 +2,9 @@
   <div class="child-component">
     <h4>Component Con (Child)</h4>
     <div class="child-content">
-      <p><strong>Theme từ Parent:</strong> {{ theme?.value ?? 'N/A' }}</p>
-      <p><strong>User từ Parent:</strong> {{ user?.value?.name ?? 'N/A' }} ({{ user?.value?.email ?? 'N/A' }})</p>
-      <p><strong>Language từ Parent:</strong> {{ language?.value ?? 'N/A' }}</p>
+      <p><strong>Theme từ Parent:</strong> {{ theme ?? 'N/A' }}</p>
+      <p><strong>User từ Parent:</strong> {{ user?.name ?? 'N/A' }} ({{ user?.email ?? 'N/A' }})</p>
+      <p><strong>Language từ Parent:</strong> {{ language ?? 'N/A' }}</p>
       <button @click="toggleTheme" class="btn btn-primary" :disabled="!toggleTheme">Toggle Theme (từ Child)</button>
       <button @click="changeLanguage" class="btn btn-secondary" :disabled="!changeLanguage">Change Language (từ Child)</button>
     </div>

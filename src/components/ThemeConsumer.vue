@@ -1,8 +1,8 @@
 <template>
   <div class="theme-consumer">
     <h4>Theme Consumer</h4>
-    <p>Current theme: <strong>{{ theme?.value ?? 'N/A' }}</strong></p>
-    <p>Is dark mode: <strong>{{ isDark?.value ? 'Yes' : 'No' }}</strong></p>
+    <p>Current theme: <strong>{{ theme ?? 'N/A' }}</strong></p>
+    <p>Is dark mode: <strong>{{ isDark ? 'Yes' : 'No' }}</strong></p>
     <button @click="toggleTheme" class="btn" :disabled="!toggleTheme">Toggle Theme</button>
   </div>
 </template>
